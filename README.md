@@ -30,12 +30,15 @@
 
 | Project | Description | Tech |
 |---------|-------------|------|
+| [Sirat - Quran & Islamic App](https://github.com/youssefshawat/sirat) | Islamic app with the Holy Quran, Hadith, prayer times, azkar, and duas | Flutter · Dart |
 | [Fahm AI](https://github.com/youssefshawat/fahm-ai) | AI-powered learning platform with a Gemini tutor, adaptive quizzes, study plans, and gamified progress tracking | React · TypeScript · Gemini API |
+| [WhatTodo](https://github.com/youssefshawat/whattodo) | Task manager with projects, labels, priorities, due dates, and swipe actions (offline, Sqflite) | Flutter · BLoC |
 | [STL Volume & Mass Analytics](https://github.com/youssefshawat/stl-volume-analytics) | CLI tool for volume, surface area, and mass analysis of STL, NIfTI, and DICOM 3D models | Python |
-| [Data Analysis with R](https://github.com/youssefshawat/Data-Analysis-project-using-R) | End-to-end EDA of US bikeshare data with data cleaning and visualizations | R · Jupyter |
-| [Student Grade Manager](https://github.com/youssefshawat/student-grade-manager) | Java console app for averages, GPA, class ranking, subject stats, and CSV export | Java |
 | [Smart Calculator](https://github.com/youssefshawat/smart-calculator) | Safe Tkinter calculator with GUI/CLI, history, and an AST-based evaluator | Python |
 | [Tic-Tac-Toe](https://github.com/youssefshawat/tic-tac-toe) | Tkinter and terminal Tic-Tac-Toe with an unbeatable minimax AI | Python |
+| [Student Grade Manager](https://github.com/youssefshawat/student-grade-manager) | Java console app for averages, GPA, class ranking, subject stats, and CSV export | Java |
+| [QuizStar](https://github.com/youssefshawat/quizstar) | Timed quiz app with multiple screens, results page, and random questions from JSON | Flutter · Dart |
+| [Data Analysis with R](https://github.com/youssefshawat/Data-Analysis-project-using-R) | End-to-end EDA of US bikeshare data with data cleaning and visualizations | R · Jupyter |
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
